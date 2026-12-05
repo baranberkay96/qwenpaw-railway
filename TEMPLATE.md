@@ -1,10 +1,10 @@
-# QwenPaw v2 Personal AI Assistant: Railway template spec
+# QwenPaw Personal AI Assistant: Railway template spec
 
 ## Listing
 
 | Field | Value |
 |---|---|
-| Name | **QwenPaw v2 Personal AI Assistant** (`v2` = major version of the pinned `v2.2.2`; upstream spelling "QwenPaw") |
+| Name | **QwenPaw Personal AI Assistant** (`v2` = major version of the pinned `v2.2.2`; upstream spelling "QwenPaw") |
 | Description | Always-on personal AI assistant with chat apps, memory and skills. (66 chars, unchanged) |
 | Category | AI/ML |
 | Tags | qwenpaw, agentscope, ai-agent, personal-assistant, telegram, discord, slack, dingtalk, feishu, llm |

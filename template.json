@@ -1,5 +1,5 @@
 {
-  "name": "QwenPaw v2 Personal AI Assistant",
+  "name": "QwenPaw Personal AI Assistant",
   "description": "Always-on personal AI assistant with chat apps, memory and skills.",
   "category": "AI/ML",
   "tags": [
@@ -172,5 +172,6 @@
       }
     }
   },
-  "buckets": []
+  "buckets": [],
+  "idSeed": "QwenPaw v2 Personal AI Assistant"
 }
